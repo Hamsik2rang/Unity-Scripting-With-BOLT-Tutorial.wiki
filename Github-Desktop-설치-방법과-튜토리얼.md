@@ -23,8 +23,8 @@ Git은 일반적으로 **터미널**(검은 화면에 이상한 명령어 잔뜩
   
 ### 5. 로그인이 완료되면 다음과 같은 화면이 표시됩니다. 
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/6.PNG?raw=true)  
-**스터디 페이지에 초대가 완료된 경우 레포지토리 목록에 SA24-Algorithm-Study 가 존재하게 됩니다.**  
-**이를 클릭한 후 하단의 'Clone Hamsik2rag/SA24-Algorithm-Study' 버튼을 클릭하여 클로닝(서버 레포지토리를 로컬에 복제)을 진행합니다.**  
+**레포지토리 목록에 자신의 레포지토리 목록이 존재하게 됩니다.**  
+**이를 클릭한 후 하단의 'Clone 레포지토리명' 버튼을 클릭하여 클로닝(서버 레포지토리를 로컬에 복제)을 진행합니다.**  
 *로컬 레포지토리를 생성할 디렉토리는 마음대로 설정해도 괜찮으나, **한글 경로명이 들어가지 않을 것**을 권장합니다.*  
   
 ![](https://github.com/Hamsik2rang/SA24-Algorithm-Study/blob/main/Image_WIKI/Install_GIt_Desktop/7.PNG?raw=true)
